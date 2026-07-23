@@ -38,17 +38,10 @@
 <h2><img src="https://raw.githubusercontent.com/marcos-inja/marcos-inja/main/gifs/haha.gif" width="25px"> GitHub stats:</h2>
 
 <div align="center">
-  <img  align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmeshIsu&layout=compact&hide=php,TSQL&theme=dark" height="200">
-  <br>
+
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=UmeshIsu&theme=dark" alt="GitHub Streak" />
-  </a>
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=UmeshIsu&count_private=true&show_icons=true&theme=dark&include_all_commits=true" height="195">
-  
-  
-  
-  
+  </a>  
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
