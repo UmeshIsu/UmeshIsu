@@ -45,3 +45,10 @@
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<h2><img src="https://raw.githubusercontent.com/marcos-inja/marcos-inja/main/gifs/haha.gif" width="25px"> Contribution Graph:</h2>
+<div align="center">
+  <a href="https://github.com/UmeshIsu">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=UmeshIsu&bg_color=0d1117&color=8b8bf7&line=6366f1&point=ffffff&area=false&hide_border=true" alt="Umesh Isuranga's Contribution Graph" />
+  </a>
+</div>
