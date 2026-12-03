@@ -22,6 +22,7 @@
 <a href="https://leetcode.com/u/eleNWn5wk9/" target="blank">
   <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" height="35" width="35" />
 </a>
+</p>
 
 
 
@@ -49,6 +50,6 @@
 <h2><img src="https://raw.githubusercontent.com/marcos-inja/marcos-inja/main/gifs/haha.gif" width="25px"> Contribution Graph:</h2>
 <div align="center">
   <a href="https://github.com/UmeshIsu">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=UmeshIsu&bg_color=0d1117&color=8b8bf7&line=6366f1&point=ffffff&area=false&hide_border=true" alt="Umesh Isuranga's Contribution Graph" />
+    <img src="https://raw.githubusercontent.com/UmeshIsu/UmeshIsu/output/contribution-graph.svg" alt="Umesh Isuranga's Contribution Graph" width="100%" />
   </a>
 </div>
